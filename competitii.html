@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Competiții - Fotbalul Românesc</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="competitii.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo-container">
+                <img src="./poze/Romania_national_football_team_logo.svg.png" alt="Logo Fotbal" class="logo">
+                <a href="index.html" class="site-title">Fotbalul Românesc</a>
+            </div>
+            
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+            </label>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Prezentare</a></li>
+                    <li><a href="istorie.html">Istoric</a></li>
+                    <li><a href="competitii.html" class="active">Competiții</a></li>
+                    <li><a href="personalitati_marcante.html">Personalități</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Formatul Competițiilor din România</h1>
+
+        <div class="competitii-layout">
+            <section class="content-box">
+                <h2>SuperLiga României</h2>
+                <p>SuperLiga este primul eșalon fotbalistic din România și are un format complex, împărțit în două faze:</p>
+                
+                <h3>Sezonul Regular</h3>
+                <p>Cele 16 echipe joacă fiecare cu fiecare, tur-retur, rezultând un total de 30 de meciuri pentru fiecare echipă.</p>
+                
+                <h3>Play-off și Play-out</h3>
+                <p>După sezonul regular, punctele se înjumătățesc, iar campionatul se divide:</p>
+                <ul>
+                    <li><b>Play-off:</b> Primele 6 echipe se luptă pentru titlul de campioană și pentru locurile în cupele europene.</li>
+                    <li><b>Play-out:</b> Următoarele 10 echipe joacă pentru a evita retrogradarea în Liga a II-a.</li>
+                </ul>
+            </section>
+
+            <aside class="content-box">
+                <h2>Informații Suplimentare</h2>
+                <p>Fotbalul modern din România folosește tehnologii și reguli aliniate la standardele internaționale.</p>
+                
+                <details>
+                    <summary><strong>Ce este sistemul VAR?</strong></summary>
+                    <p>VAR (Video Assistant Referee) este un sistem de arbitraj video folosit în SuperLiga pentru a ajuta arbitrii să ia decizii corecte în momente cheie: goluri, penalty-uri, cartonașe roșii directe și identificarea greșită a jucătorilor.</p>
+                </details>
+            </aside>
+        </div>
+
+        <hr>
+
+        <h2>Galerie Foto SuperLiga</h2>
+        <div class="slideshow-container">
+            <input type="radio" id="slide1" name="slides" checked>
+            <input type="radio" id="slide2" name="slides">
+            <input type="radio" id="slide3" name="slides">
+
+            <div class="slides">
+                <div class="slide" id="s1">
+                    <img src="./poze/img.jpg" alt="Scenă dintr-un meci din SuperLiga">
+                </div>
+                <div class="slide" id="s2">
+                    <img src="./poze/Adobe Express - file.jpg" alt="Suporteri pe stadion">
+                </div>
+                <div class="slide" id="s3">
+                    <img src="./poze/sportal-downloaded-239f3f1c-e7a9-4cf1-9e0b-acd5e3370dd9.jpeg" alt="Trofeul SuperLigii">
+                </div>
+            </div>
+
+            <div class="slide-navigation">
+                <label for="slide1" class="nav-dot"></label>
+                <label for="slide2" class="nav-dot"></label>
+                <label for="slide3" class="nav-dot"></label>
+            </div>
+        </div>
+
+    <h2>Rezumat Video SuperLiga</h2>
+        <p>Mai jos este un clip cu unele dintre cele mai frumoase momente dintr-un sezon recent al SuperLigii.</p>
+        
+        <div class="video-container">
+            <iframe 
+                src="https://www.youtube.com/embed/xZHrmEiztXg?si=XRfwfV6Ng2gt1pz1" 
+                title="YouTube video player" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" 
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        </main>
+
+    <footer class="site-footer">
+        <p>© 2025 Fotbalul Românesc.</p>
+    </footer>
+
+</body>
+</html>
